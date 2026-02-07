@@ -17,11 +17,6 @@
 
 ---
 
-## ⏳ Coming Soon
-
-[![Firefox Add-ons](https://img.shields.io/badge/Firefox-Add--ons-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/extensions/)
-
-
 ## ✨ Features
 
 ### 📱 QR Code Content Types
@@ -90,7 +85,7 @@ QR Nest is built using:
 - 🌐 HTML, CSS, and JavaScript
 - 📊 [QRCode.js](https://github.com/davidshimjs/qrcodejs) for QR code generation
 - 🎨 [Spectrum](https://bgrins.github.io/spectrum/) for color picker functionality
-- 🧩 Chrome/Firefox extension APIs
+
 
 ## 📥 Installation
 ### 🔵💻 Chrome (Google Chrome)
@@ -132,5 +127,5 @@ Find me on GitHub: [@labrat-0](https://github.com/labrat-0)
 ---
 
 <p align="center">
-  <small>© 2023 QR Nest. All rights reserved.</small>
+  <small>© 2024 QR Nest. All rights reserved.</small>
 </p> 
