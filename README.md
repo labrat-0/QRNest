@@ -1,3 +1,13 @@
+<div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/ratlabs-banner.svg" alt="RatLabs · QRNest" width="100%"></a>
+
+![javascript](https://img.shields.io/badge/javascript-extension-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=javascript&logoColor=39d353)
+![qr](https://img.shields.io/badge/qr-codes-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
 # 🐀 QR_Nest ✨🎯🚀
 
 > 🚀 A modern, lightweight browser extension for creating, customizing, and managing QR codes.
@@ -109,7 +119,7 @@ QR Nest is built using:
 ---
 
 ### 🧩💡 Tip: One Extension, Two Browsers  
-Both **Chrome** and **Edge** are built on **Chromium**, so you can use the **same extension files** in either browser. Choose whichever one you like — setup is identical!
+Both **Chrome** and **Edge** are built on **Chromium**, so you can use the **same extension files** in either browser. Choose whichever one you like, setup is identical!
 
 ## 📝 Feedback & Support
 
@@ -128,4 +138,14 @@ Find me on GitHub: [@labrat-0](https://github.com/labrat-0)
 
 <p align="center">
   <small>© 2024 QR Nest. All rights reserved.</small>
-</p> 
+</p>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/ratlabs-footer.svg" alt="Confine yourself to the present. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
