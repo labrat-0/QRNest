@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/ratlabs-banner.svg?v=202611290837" alt="RatLabs · QRNest" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/ratlabs-banner.svg?v=202611290858" alt="RatLabs · QRNest" width="100%"></a>
 
 ![javascript](https://img.shields.io/badge/javascript-extension-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=javascript&logoColor=7aa2f7)
 ![qr](https://img.shields.io/badge/qr-codes-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)
@@ -144,7 +144,7 @@ Find me on GitHub: [@labrat-0](https://github.com/labrat-0)
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/ratlabs-footer.svg?v=202611290837" alt="Confine yourself to the present. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/ratlabs-footer.svg?v=202611290858" alt="Confine yourself to the present. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
