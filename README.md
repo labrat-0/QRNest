@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/labrat-0/QRNest"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/hero.svg?v=202612271" alt="QRNest: Create, style and keep your QR codes." width="100%"></a>
+<a href="https://github.com/labrat-0/QRNest"><img src="https://cdn.jsdelivr.net/gh/labrat-0/QRNest@8026fc9c85790ff04284fdef1dc811d1a7cf0698/.github/hero.svg" alt="QRNest: Create, style and keep your QR codes." width="100%"></a>
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/badges.svg?v=1" alt="javascript: extension, qr: codes, ratlabs: lab" width="460"></a>
+<a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/QRNest@8026fc9c85790ff04284fdef1dc811d1a7cf0698/.github/badges.svg" alt="javascript: extension, qr: codes, ratlabs: lab" width="460"></a>
 
 </div>
 
@@ -142,7 +142,7 @@ Find me on GitHub: [@labrat-0](https://github.com/labrat-0)
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/ratlabs-footer.svg?v=202612271" alt="Confine yourself to the present. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://cdn.jsdelivr.net/gh/labrat-0/QRNest@8026fc9c85790ff04284fdef1dc811d1a7cf0698/.github/ratlabs-footer.svg" alt="Confine yourself to the present. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
