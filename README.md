@@ -2,9 +2,7 @@
 
 <a href="https://github.com/labrat-0/QRNest"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/hero.svg?v=202612271" alt="QRNest: Create, style and keep your QR codes." width="100%"></a>
 
-![javascript](https://img.shields.io/badge/javascript-extension-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=javascript&logoColor=edf3fb)
-![qr](https://img.shields.io/badge/qr-codes-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/QRNest/main/.github/badges.svg?v=1" alt="javascript: extension, qr: codes, ratlabs: lab" width="460"></a>
 
 </div>
 
@@ -23,7 +21,7 @@
 
 ## Available Web Stores
 
-[![Chromium Web Store](https://img.shields.io/badge/Chromium-Web_Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chrome.google.com/webstore/category/extensions)
+[Chrome Web Store](https://chrome.google.com/webstore/category/extensions)
 
 
 ---
